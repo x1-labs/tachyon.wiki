@@ -17,4 +17,4 @@
   * [v2.0 Release Schedule](v2.0-Release-Schedule)
   * [v2.1 Release Schedule](v2.1-Release-Schedule)
 * **Restart Instructions**
-  * [2024-01-02 Testnet Restart](2024‐01‐02-Testnet-Rollback-and-Restart)
+  * [v2.0 Testnet Restart](v2.0-Testnet-Restart.md)
