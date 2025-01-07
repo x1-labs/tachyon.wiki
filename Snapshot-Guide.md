@@ -3,14 +3,14 @@ This guide is for operators who have had trouble generating a snapshot in the pa
 ## Context
 In order to process a transaction, the validator needs information about the pre-existing state of the blockchain. That state could be determined by starting at genesis and replaying every block prior to the transaction of interest. Replaying that many transactions is impractical, so instead we use snapshots.
 
-The agave-validator process stores several kinds of state on disk, including ledger and snapshots:
+The tachyon-validator process stores several kinds of state on disk, including ledger and snapshots:
 * blockstore - a collection of transactions, packed into blocks. Due to space limitations most nodes only retain the last 1-2 days worth of transactions in their local ledger.
   * This dates corresponds to the `rocksdb` directory
 * snapshots
   * full - a complete set of information about a specific block, containing all the state necessary to replay transactions for the next block. These are named `snapshot-<slot>-<hash>.tar.zst`.
   * incremental - A set of differences that can be applied to a full snapshot to fast-forward to a subsequent block without replaying all the transactions in between. These are named `incremental-snapshot-<base slot>-<slot>-<hash>.tar.zst`.
 
-By default, Agave generates a full snapshot every 25,000 blocks and an incremental snapshot every 100 blocks. 
+By default, Tachyon generates a full snapshot every 25,000 blocks and an incremental snapshot every 100 blocks. 
 
 Transactions can only be replayed going forward, not in reverse, so if you have a snapshot for slot S, and a ledger containing nearby blocks you can generate a snapshot for slot S+1, S+2, etc, but not S-1 or earlier slots.
 
@@ -38,8 +38,8 @@ There are three common reasons that might prevent an operator from creating a sn
 
 ### 3. A suitable snapshot at some slot S < X is available and the necessary blocks (S, X] are available in the blockstore, but an additional snapshot exists at slot T where T > X
 
-**Cause:** agave-ledger-tool always tries to use the latest snapshot available
+**Cause:** tachyon-ledger-tool always tries to use the latest snapshot available
 
-**Solution:** Examine the slot numbers in the snapshot filenames and move snapshots at slot T where T > X to some different, backup directory. This will allow `agave-ledger-tool` to find the correct snapshot at slot S where S < X
+**Solution:** Examine the slot numbers in the snapshot filenames and move snapshots at slot T where T > X to some different, backup directory. This will allow `tachyon-ledger-tool` to find the correct snapshot at slot S where S < X
 
 

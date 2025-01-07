@@ -1,6 +1,6 @@
-## Agave Backport Review Guidelines
+## Tachyon Backport Review Guidelines
 
-Code changes to Agave are normally made to the master branch. Bug fixes can be backported directly to the beta and stable branches if the benefit of doing so outweighs the risk. Backports must be approved by a member of the [Backport Reviewers group](https://github.com/orgs/anza-xyz/teams/backport-reviewers).
+Code changes to Tachyon are normally made to the master branch. Bug fixes can be backported directly to the beta and stable branches if the benefit of doing so outweighs the risk. Backports must be approved by a member of the [Backport Reviewers group](https://github.com/orgs/anza-xyz/teams/backport-reviewers).
 
 ### Backports must:
 * Fix a bug, or facilitate debugging of a known / suspected bug

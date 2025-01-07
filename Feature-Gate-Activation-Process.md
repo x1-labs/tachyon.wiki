@@ -65,9 +65,9 @@ Message in `#<cluster>-feature-gates` that the feature gate has been activated. 
 
 ### 6. Post-activation tasks
 1. Update Status and Epoch fields in the the [Feature Gate Tracker]
-3. In case it was the last activation of the feature gate, open a PR to remove its feature gating logic on master. But leave its key and description in [sdk/feature-set/src/lib.rs](https://github.com/anza-xyz/agave/blob/master/sdk/feature-set/src/lib.rs)
+3. In case it was the last activation of the feature gate, open a PR to remove its feature gating logic on master. But leave its key and description in [sdk/feature-set/src/lib.rs](https://github.com/x1-labs/tachyon/blob/master/sdk/feature-set/src/lib.rs)
 
-[Feature Gate Tracker Schedule]: https://github.com/anza-xyz/agave/wiki/Feature-Gate-Tracker-Schedule
+[Feature Gate Tracker Schedule]: https://github.com/x1-labs/tachyon/wiki/Feature-Gate-Tracker-Schedule
 [Feature Gate Tracker]: https://github.com/orgs/anza-xyz/projects/9
 [Solana Discord]: https://discordapp.com/invite/pquxPsq
 [`#mb-announcements`]: https://discord.com/channels/428295358100013066/669406841830244375

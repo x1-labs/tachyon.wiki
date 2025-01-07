@@ -9,6 +9,6 @@ Feature gates work by creating a keypair so that features can be identified by a
 
 # How do I Add a Feature Gate?
 Note: These instructions provide mechanics on September 2024. It is possible specific commands will have changed since then.
-1. Follow the steps described at the top of [sdk/feature-set/src/lib.rs](https://github.com/anza-xyz/agave/blob/master/sdk/feature-set/src/lib.rs) to generate keypair, create public module, and add desired feature switch logic
+1. Follow the steps described at the top of [sdk/feature-set/src/lib.rs](https://github.com/x1-labs/tachyon/blob/master/sdk/feature-set/src/lib.rs) to generate keypair, create public module, and add desired feature switch logic
 1. Create a new issue in the [Feature Gate Tracker repo](https://github.com/anza-xyz/feature-gate-tracker/issues). If you don't have access please contact the Anza devops team in [Solana Discord #devops](https://discord.com/channels/428295358100013066/560503042458517505)
 1. After code has been pushed in, refer to [Feature Activation Process](Feature-Gate-Activation-Process) for next steps
